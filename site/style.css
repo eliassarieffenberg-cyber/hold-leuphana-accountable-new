@@ -865,7 +865,7 @@ h3 {
     color: var(--text);
 }
 
-/* Partner logos in the footer (single colour, no boxes) */
+/* Partner logos in the footer (no boxes) */
 .footer-logos {
     margin-top: 40px;
     padding-top: 24px;
@@ -897,7 +897,6 @@ h3 {
 .footer-logos img {
     width: auto;
     height: 68px;
-    opacity: 0.8;
 }
 
 .footer-logos img[src*="urzi"] {
